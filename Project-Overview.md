@@ -17,4 +17,4 @@ The BME680 connects to the Arduino Uno R3 using an SPI interface, where the Ardu
 sensor values to the Raspberry Pi 3B through a USB serial connection. The Raspberry Pi receives the data, processes it, and displays the environmental information on the 7‑inch touch screen.
 
 This architecture provides a simple, reliable, and safe communication path between the microcontroller and the embedded Linux system, while enabling a responsive and user‑friendly monitoring interface.
-<img width="1041" height="826" alt="project-hardware-overview" src="https://github.com/user-attachments/assets/63a388e0-69bf-49dc-961f-19b671a798d3" />
+
