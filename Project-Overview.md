@@ -18,4 +18,4 @@ sensor values to the Raspberry Pi 3B through a USB serial connection. The Raspbe
 
 This architecture provides a simple, reliable, and safe communication path between the microcontroller and the embedded Linux system, while enabling a responsive and user‑friendly monitoring interface.
 
-<img width="571" height="637" alt="Screenshot 2026-08-26 233225" src="https://github.com/user-attachments/assets/9239dcb8-b7b7-4754-88aa-3079f7289fa3" />
+<img width="712" height="557" alt="SYSTEM-OVERVIEW" src="https://github.com/user-attachments/assets/82757923-fae7-43d7-815f-ea80fced672c" />
