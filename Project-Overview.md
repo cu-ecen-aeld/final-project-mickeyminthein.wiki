@@ -12,6 +12,22 @@ Arduino Uno R3
 Raspberry Pi 3 Model B
 
 7‑inch touch screen display
+## Target Build System
+Yocto
+## Hardware Platform
+Raspberry Pi 3B
+## Open Source Projects Used
+Yocto
+Qt
+BME680 libraries
+## Previous Discussed Content
+char driver
+## Source Code Organization
+Yocto Repository will be hosted at[TBD]
+## Team project members:
+Min Min Thein
+## Schedule Page
+[Schedule Page]https://github.com/users/mickeyminthein/projects/6
 
 The BME680 connects to the Arduino Uno R3 using an SPI interface, where the Arduino continuously reads sensor data. The Arduino then sends the processed 
 sensor values to the Raspberry Pi 3B through a USB serial connection. The Raspberry Pi receives the data, processes it, and displays the environmental information on the 7‑inch touch screen.
