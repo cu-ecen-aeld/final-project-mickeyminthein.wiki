@@ -19,15 +19,18 @@ Yocto
 Raspberry Pi 3B
 ## Open Source Projects Used
 Yocto
+
 Qt
+
 BME680 libraries
+
 ## Previous Discussed Content
 char driver
 ## New Content
 I am going to implement the BME sensor data reading through serial communication.
 I am going to build a custom yocto image which supports the GUI application using Qt library
 ## Source Code Organization
-Yocto Repository will be hosted at[TBD]
+Yocto Repository will be hosted at(https://github.com/cu-ecen-aeld/final-project-mickeyminthein)
 ## Team project members:
 Min Min Thein
 ## Schedule Page
