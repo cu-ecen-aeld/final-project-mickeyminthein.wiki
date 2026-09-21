@@ -16,15 +16,17 @@ The motivation behind this project is to design a minimal, purpose‑built embed
 
 
 ## Target Build System
-Yocto
+Yocto will be used to build the embedded Linux image for the Raspberry Pi.
 ## Hardware Platform
-Raspberry Pi 3B
+- Raspberry Pi 3B
+- BME680
+- Arduino Uno R3 
+- 7 Inch Touch Screen
+
 ## Open Source Projects Used
-Yocto
-
-Qt
-
-BME680 libraries
+- Yocto 
+- Qt
+- BME680 libraries
 
 ## Previous Discussed Content
 char driver
